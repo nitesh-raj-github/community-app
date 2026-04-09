@@ -1,0 +1,27 @@
+version: "3.9"
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    environment:
+      - JWT_ACCESS_SECRET=dev-access-secret
+      - JWT_REFRESH_SECRET=dev-refresh-secret
+      - ACCESS_TOKEN_TTL=15m
+      - REFRESH_TOKEN_TTL_DAYS=14
+      - UPLOAD_DIR=./uploads
+    ports:
+      - "4000:4000"
+    volumes:
+      - ./apps/api/data:/app/apps/api/data
+      - ./apps/api/uploads:/app/apps/api/uploads
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    ports:
+      - "5173:5173"
+    depends_on:
+      - api

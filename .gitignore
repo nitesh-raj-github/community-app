@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+npm-debug.log*
+.DS_Store
+Thumbs.db
+apps/api/uploads/
+apps/api/prisma/dev.db
+apps/api/prisma/dev.db-journal

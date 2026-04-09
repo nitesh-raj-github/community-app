@@ -1,0 +1,200 @@
+{
+  "users": [
+    {
+      "id": "c5e1decc-206a-4a36-a6d9-85ae837785a3",
+      "name": "Admin Desk",
+      "email": "admin@example.com",
+      "passwordHash": "$2a$10$fMIdIpugAhtyl6psOUXGZOBuN53.U685lIKg7obJcHvbjCqDMxKAC",
+      "role": "ADMIN",
+      "bio": "Administration and moderation account.",
+      "avatarUrl": null,
+      "createdAt": "2026-04-09T10:06:43.273Z"
+    },
+    {
+      "id": "4b991146-56d6-4f5b-88c3-eadb411fd248",
+      "name": "Asha Menon",
+      "email": "asha@example.com",
+      "passwordHash": "$2a$10$BbboARl2KjCDhG7Y7/p.2.29AimOvrSzCAjH2jfR3TkIxIUiXRGBe",
+      "role": "MEMBER",
+      "bio": "Volunteer coordinator focused on local action.",
+      "avatarUrl": null,
+      "createdAt": "2026-04-09T10:06:43.404Z"
+    },
+    {
+      "id": "c851ecfa-226d-4a32-95f6-f07ec0fbf714",
+      "name": "Rahul Sharma",
+      "email": "rahul@example.com",
+      "passwordHash": "$2a$10$9tgQBQb5exbMf5SzCZ61YexWOOH1JXf/vbvAWgDM2a77D3tUDs4QS",
+      "role": "MEMBER",
+      "bio": "Club coordinator for creative programs.",
+      "avatarUrl": null,
+      "createdAt": "2026-04-09T10:06:43.523Z"
+    },
+    {
+      "id": "f358aaed-e4b9-4dc7-912e-6052a88ef340",
+      "name": "Nitesh",
+      "email": "admin@gmail.com",
+      "passwordHash": "$2a$10$7SCl/SkDVJo1P2Iw0iHYh.0Mf5/GIBFYzoxhcCawG3jpNyu1tmn8O",
+      "role": "MEMBER",
+      "bio": "New member",
+      "avatarUrl": "/uploads/1775730171227-159070.jpg",
+      "createdAt": "2026-04-09T10:21:54.756Z"
+    }
+  ],
+  "refreshTokens": [
+    {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJmMzU4YWFlZC1lNGI5LTRkYzctOTEyZS02MDUyYTg4ZWYzNDAiLCJyb2xlIjoiTUVNQkVSIiwiaWF0IjoxNzc1NzMwMTE0LCJleHAiOjE3NzY5Mzk3MTR9.j_0Fjhmva3sgHgEwzAaWfs6RCRUKPHUjudWjUPPYFes",
+      "userId": "f358aaed-e4b9-4dc7-912e-6052a88ef340",
+      "expiresAt": "2026-04-23T10:21:54.765Z"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "c4d20a4a-ff3c-4d56-8ca2-665fab221c19",
+      "title": "Town Hall This Saturday",
+      "body": "Join the open town hall to discuss upcoming community initiatives.",
+      "audience": "All Members",
+      "published": true,
+      "scheduledAt": null,
+      "publishedAt": "2026-04-09T10:06:43.523Z"
+    },
+    {
+      "id": "d57f1b39-bda4-4e90-ac70-41a73a1ad490",
+      "title": "Profile Verification Reminder",
+      "body": "Please verify emergency contact details before Friday.",
+      "audience": "All Members",
+      "published": true,
+      "scheduledAt": null,
+      "publishedAt": "2026-04-09T10:06:43.523Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "257cd5c3-9752-45ad-ba85-c87ed7fbf673",
+      "authorId": "f358aaed-e4b9-4dc7-912e-6052a88ef340",
+      "content": "hyyyy",
+      "imageUrl": "/uploads/1775732774170-897755.jpg",
+      "createdAt": "2026-04-09T11:06:14.176Z",
+      "comments": [
+        {
+          "id": "9b8eca65-05ff-4852-8642-62a58a908837",
+          "authorId": "f358aaed-e4b9-4dc7-912e-6052a88ef340",
+          "content": "hh",
+          "createdAt": "2026-04-09T11:06:25.019Z"
+        }
+      ],
+      "reactions": [],
+      "savedBy": []
+    },
+    {
+      "id": "efe80514-ecf0-42bd-9015-2e768bf05568",
+      "authorId": "4b991146-56d6-4f5b-88c3-eadb411fd248",
+      "content": "Cleanup drive registration is open. Add your preferred timeslot.",
+      "imageUrl": null,
+      "createdAt": "2026-04-09T10:06:43.523Z",
+      "comments": [],
+      "reactions": [],
+      "savedBy": []
+    },
+    {
+      "id": "e76eeae0-b51d-47f6-b7d5-95de308da070",
+      "authorId": "c851ecfa-226d-4a32-95f6-f07ec0fbf714",
+      "content": "Photography workshop starts Monday evening.",
+      "imageUrl": null,
+      "createdAt": "2026-04-09T10:06:43.523Z",
+      "comments": [],
+      "reactions": [],
+      "savedBy": []
+    }
+  ],
+  "notifications": [],
+  "messages": [],
+  "connections": [],
+  "reports": [],
+  "audits": [
+    {
+      "id": "d5a1f8a5-1b46-4a4b-9704-8ad3930c3a11",
+      "userId": "c5e1decc-206a-4a36-a6d9-85ae837785a3",
+      "action": "SYSTEM_SEED",
+      "target": "bootstrap",
+      "createdAt": "2026-04-09T10:06:43.523Z"
+    }
+  ],
+  "groups": [
+    {
+      "id": "e71d5aa4-428b-479f-bb17-e2e214bf254d",
+      "name": "Green Action Team",
+      "description": "Environment and volunteer programs.",
+      "memberIds": [
+        "4b991146-56d6-4f5b-88c3-eadb411fd248",
+        "c851ecfa-226d-4a32-95f6-f07ec0fbf714",
+        "f358aaed-e4b9-4dc7-912e-6052a88ef340"
+      ],
+      "createdAt": "2026-04-09T10:06:43.523Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "31a1b746-d586-4b29-9377-5a2380a16185",
+      "title": "Community Cleanup",
+      "description": "Monthly cleanup and awareness walk.",
+      "startsAt": "2026-04-12T10:06:43.523Z",
+      "location": "Central Park",
+      "rsvps": {
+        "f358aaed-e4b9-4dc7-912e-6052a88ef340": "GOING"
+      },
+      "createdAt": "2026-04-09T10:06:43.523Z",
+      "checkinCode": "9656FF51",
+      "checkins": []
+    }
+  ],
+  "reputations": [
+    {
+      "userId": "c5e1decc-206a-4a36-a6d9-85ae837785a3",
+      "points": 0,
+      "badges": []
+    },
+    {
+      "userId": "4b991146-56d6-4f5b-88c3-eadb411fd248",
+      "points": 0,
+      "badges": []
+    },
+    {
+      "userId": "c851ecfa-226d-4a32-95f6-f07ec0fbf714",
+      "points": 0,
+      "badges": []
+    },
+    {
+      "userId": "f358aaed-e4b9-4dc7-912e-6052a88ef340",
+      "points": 8,
+      "badges": []
+    }
+  ],
+  "polls": [],
+  "listings": [],
+  "incidents": [],
+  "donationCampaigns": [],
+  "moderationScans": [
+    {
+      "id": "8343662a-4d2e-47a9-9800-4bf48cc525a1",
+      "text": "hh",
+      "sourceType": "COMMENT",
+      "sourceId": "9b8eca65-05ff-4852-8642-62a58a908837",
+      "score": 0,
+      "flags": [],
+      "recommendedAction": "ALLOW",
+      "createdAt": "2026-04-09T11:06:25.019Z"
+    },
+    {
+      "id": "f460d002-fa5e-4a50-a9f5-c40a28fb4847",
+      "text": "hyyyy",
+      "sourceType": "POST",
+      "sourceId": "257cd5c3-9752-45ad-ba85-c87ed7fbf673",
+      "score": 0,
+      "flags": [],
+      "recommendedAction": "ALLOW",
+      "createdAt": "2026-04-09T11:06:14.176Z"
+    }
+  ],
+  "subCommunities": []
+}
