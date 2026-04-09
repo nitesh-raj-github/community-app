@@ -74,8 +74,10 @@ type SystemCheck = {
 type ThemeName = "aurora" | "ocean" | "sunset";
 type TimelineItem = { id: string; type: string; title: string; detail: string; createdAt: string };
 
-const API = "http://localhost:4000/api";
-const ROOT = "http://localhost:4000";
+const API_BASE_URL = (import.meta.env.VITE_API_URL ?? "http://localhost:4000").replace(/\/+$/, "");
+const SOCKET_URL = (import.meta.env.VITE_SOCKET_URL ?? API_BASE_URL).replace(/\/+$/, "");
+const API = `${API_BASE_URL}/api`;
+const ROOT = API_BASE_URL;
 
 async function api<T>(
   path: string,
@@ -186,7 +188,7 @@ function Auth({ mode, onAuth }: { mode: "login" | "signup"; onAuth: (auth: AuthR
   return (
     <div className="auth-page">
       <form className="auth-card" onSubmit={submit}>
-        <p className="eyebrow">Community Connect</p>
+        <p className="eyebrow">Skyreti Community</p>
         <h1>{mode === "login" ? "Login" : "Signup"}</h1>
         {mode === "signup" ? <input placeholder="Name" value={name} onChange={(e) => setName(e.target.value)} required /> : null}
         <input placeholder="Email" type="email" value={email} onChange={(e) => setEmail(e.target.value)} required />
@@ -267,7 +269,7 @@ function Shell({ user, access, refresh, setTokens, logout, onUser }: { user: Use
   return (
     <div className={`app-shell theme-${theme}`}>
       <nav className="topbar">
-        <div><p className="eyebrow">Fullstack Community</p><h2>{user.name}</h2></div>
+        <div><p className="eyebrow">Skyreti Community</p><h2>{user.name}</h2></div>
         <div className="nav-links">
           <NavLink className="nav-link" to="/app" end>Feed</NavLink>
           <NavLink className="nav-link" to="/app/timeline">Timeline</NavLink>
@@ -320,7 +322,7 @@ function Shell({ user, access, refresh, setTokens, logout, onUser }: { user: Use
 
       <footer className="app-footer">
         <div>
-          <strong>Community Connect</strong>
+          <strong>Skyreti Community</strong>
           <p>Safer communication, smarter collaboration, stronger communities.</p>
         </div>
         <div className="app-footer__meta">
@@ -478,7 +480,7 @@ function Chat({ user, access, refresh, setTokens, logout }: { user: User; access
   const [text, setText] = useState("");
 
   useEffect(() => {
-    const socket = io("http://localhost:4000", { auth: { token: access } });
+    const socket = io(SOCKET_URL, { auth: { token: access } });
     socket.on("chat:message", (msg: Message) => {
       setMessages((prev) => [...prev, msg]);
     });

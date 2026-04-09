@@ -1,4 +1,4 @@
-# Community Interaction and Management Application
+# Skyreti Community
 
 ## Overview
 
@@ -69,10 +69,9 @@ npm install
 ### 2. Setup environment
 
 ```bash
-npm install
+cp apps/api/.env.example apps/api/.env
+cp apps/web/.env.example apps/web/.env
 ```
-
-Copy `apps/api/.env.example` to `apps/api/.env` if you want to customize secrets/paths.
 
 ### 3. Start both apps in development mode
 
@@ -102,6 +101,24 @@ npm run dev:web
 ```bash
 docker compose up --build
 ```
+
+## Production Deployment
+
+1. Deploy API service:
+- Build command: `npm install && npm run build -w apps/api`
+- Start command: `node apps/api/dist/index.js`
+- Required env: `PORT`, `JWT_ACCESS_SECRET`, `JWT_REFRESH_SECRET`, `ACCESS_TOKEN_TTL`, `REFRESH_TOKEN_TTL_DAYS`, `UPLOAD_DIR`
+
+2. Deploy Web service:
+- Build command: `npm install && npm run build -w apps/web`
+- Publish directory: `apps/web/dist`
+- Set web env:
+  - `VITE_API_URL=https://your-api-domain.com`
+  - `VITE_SOCKET_URL=https://your-api-domain.com`
+
+3. Deploy with Docker (production image):
+- API image serves compiled backend on port `4000`
+- Web image serves static build via nginx on port `80`
 
 ## CI and Testing
 

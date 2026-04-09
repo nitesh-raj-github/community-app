@@ -14,7 +14,7 @@ async function bootstrap() {
   createSocketServer(server);
 
   server.listen(port, () => {
-    console.log(`Community API running on http://localhost:${port}`);
+    console.log(`Skyreti Community API running on http://localhost:${port}`);
   });
 }
 
